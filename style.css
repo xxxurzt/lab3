@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Oswald", sans-serif;
+  background: #0b0b0f; /* чуть глубже, чем было */
+  color: #fff;
+}
+
+/* шапка */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(15, 15, 20, 0.6);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.header__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo {
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: #46F4DB;
+}
+
+.header__nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header__link {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.header__link:hover {
+  color: #46F4DB;
+}
+
+/* информация */
+.info {
+  padding: 120px 20px 80px;
+  text-align: center;
+  background:
+    radial-gradient(circle at top, rgba(70,244,219,0.2), transparent 60%);
+}
+
+.info__title {
+  font-size: 52px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.info__text {
+  opacity: 0.7;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.info__button {
+  padding: 14px 34px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #46F4DB, #00c9a7);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.info__button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(70,244,219,0.3);
+}
+
+/* курсы */
+.courses {
+  padding: 60px 20px;
+}
+
+.courses__list {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.courses__item {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.courses__item:hover {
+  transform: translateY(-8px);
+  border-color: rgba(70,244,219,0.4);
+  box-shadow: 0 15px 40px rgba(70,244,219,0.15);
+}
+
+.courses__title {
+  margin-bottom: 10px;
+  color: #46F4DB;
+}
+
+/* консультанция */
+.subscribe {
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe__title {
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+.subscribe__form {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+}
+
+.subscribe__input {
+  padding: 15px 20px;
+  border-radius: 30px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: #111;
+  color: #fff;
+}
+
+.subscribe__button {
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #46F4DB, #00c9a7);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.subscribe__button:hover {
+  box-shadow: 0 10px 25px rgba(70,244,219,0.25);
+}
+
+.subscribe__agree {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* футер */
+.footer {
+  margin-top: 60px;
+  background: #0f0f14;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer__top {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__logo {
+  color: #46F4DB;
+  font-size: 18px;
+}
+
+.footer__subtitle {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+}
+
+.footer__menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  color: rgba(255,255,255,0.7);
+}
+
+.footer__item:hover {
+  color: #46F4DB;
+  cursor: pointer;
+}
